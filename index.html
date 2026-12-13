@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – TuckDocket</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0f19;
+      --card: #121826;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #1e293b;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --border: #e2e8f0;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.5rem;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for TuckDocket</h1>
+    <p class="meta">
+      <strong>Package Name:</strong> com.ussi.tuckdocket<br />
+      <strong>Developer:</strong> WeAreUssi<br />
+      <strong>Effective Date:</strong> December 13, 2026
+    </p>
+
+    <p>
+      TuckDocket is built as a local-first personal vault for organizing your payment card details,
+      gift vouchers, and reward tracking on your Android device. Your privacy is central to how the
+      app works: your vault records are stored locally on your device and are not uploaded to
+      developer-owned cloud servers.
+    </p>
+
+    <h2>1. Information You Store in the App</h2>
+    <p>
+      When you use TuckDocket, you may voluntarily enter and store information such as:
+    </p>
+    <ul>
+      <li>Payment card labels, masked/full card numbers, expiry dates, CVV/CVC codes, and optional PIN notes.</li>
+      <li>Gift voucher codes, PINs, balances, expiry dates, and redemption records.</li>
+      <li>Local app preferences, lifecycle status flags, and reward/usage analytics calculated on-device.</li>
+    </ul>
+    <p>
+      All sensitive vault fields are encrypted locally on your device using Android Keystore-backed
+      cryptography (Google Tink AES-256-GCM) and stored in a local database.
+    </p>
+
+    <h2>2. Data Collection, Sharing &amp; Cloud Sync</h2>
+    <ul>
+      <li><strong>No Developer Servers:</strong> TuckDocket does not operate backend servers that collect, view, or store your vault entries.</li>
+      <li><strong>No Sale or Advertising Tracking:</strong> We do not sell, rent, or trade your personal or financial information, and TuckDocket does not include third-party behavioral advertising SDKs.</li>
+      <li><strong>Backups Disabled:</strong> Android automatic cloud backup and device-to-device data extraction are disabled in the app manifest to keep sensitive vault data from leaving your device unexpectedly.</li>
+    </ul>
+
+    <h2>3. Permissions &amp; System Services Used</h2>
+    <ul>
+      <li><strong>Biometric / Device Credential Authentication (<code>USE_BIOMETRIC</code>):</strong> Used strictly on-device to lock and unlock access to your vault and autofill credentials.</li>
+      <li><strong>Android Autofill Service (<code>BIND_AUTOFILL_SERVICE</code>):</strong> Optional system integration that lets you fill opted-in card details into supported payment fields only after authentication. Screen structure metadata inspected during an autofill request is processed transiently in memory on-device and is never logged or transmitted.</li>
+      <li><strong>Display Over Other Apps &amp; Foreground Service (<code>SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used only when you actively launch Floating Mode to view or copy saved card/voucher details while using another app.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used for optional voucher expiry reminders and active Floating Mode status controls.</li>
+      <li><strong>On-Device OCR / Barcode Processing:</strong> Any text or barcode scanning runs locally on your device via Google ML Kit / ZXing without sending your images or card details to the developer.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Your data remains exclusively on your device until you edit or delete individual entries inside
+      TuckDocket, clear the app's storage in Android Settings, or uninstall the app. Uninstalling
+      TuckDocket permanently deletes its local database and encryption keys from your device.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      TuckDocket is intended for general adult utility use and is not directed to children under 13.
+      We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app improvements or legal/store
+      requirements. Any updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or TuckDocket's privacy practices, please
+      contact:<br />
+      <strong>Developer:</strong> WeAreUssi<br />
+      <strong>Email:</strong> <a href="mailto:WeAreUssi@outlook.com">WeAreUssi@outlook.com</a>
+    </p>
+  </main>
+</body>
+</html>
