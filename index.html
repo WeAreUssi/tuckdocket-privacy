@@ -71,14 +71,14 @@
     <p class="meta">
       <strong>Package Name:</strong> com.ussi.tuckdocket<br />
       <strong>Developer:</strong> WeAreUssi<br />
-      <strong>Effective Date:</strong> December 13, 2026
+      <strong>Effective Date:</strong> December 15, 2026
     </p>
 
     <p>
       TuckDocket is built as a local-first personal vault for organizing your payment card details,
-      gift vouchers, and reward tracking on your Android device. Your privacy is central to how the
-      app works: your vault records are stored locally on your device and are not uploaded to
-      developer-owned cloud servers.
+      gift vouchers, bank account details, passwords, and reward tracking on your Android device.
+      Your privacy is central to how the app works: your vault records are stored locally on your
+      device and are not uploaded to developer-owned cloud servers.
     </p>
 
     <h2>1. Information You Store in the App</h2>
@@ -88,6 +88,7 @@
     <ul>
       <li>Payment card labels, masked/full card numbers, expiry dates, CVV/CVC codes, and optional PIN notes.</li>
       <li>Gift voucher codes, PINs, balances, expiry dates, and redemption records.</li>
+      <li>Bank account details, login usernames, passwords, and optional security notes.</li>
       <li>Local app preferences, lifecycle status flags, and reward/usage analytics calculated on-device.</li>
     </ul>
     <p>
@@ -99,7 +100,9 @@
     <ul>
       <li><strong>No Developer Servers:</strong> TuckDocket does not operate backend servers that collect, view, or store your vault entries.</li>
       <li><strong>No Sale or Advertising Tracking:</strong> We do not sell, rent, or trade your personal or financial information, and TuckDocket does not include third-party behavioral advertising SDKs.</li>
-      <li><strong>Backups Disabled:</strong> Android automatic cloud backup and device-to-device data extraction are disabled in the app manifest to keep sensitive vault data from leaving your device unexpectedly.</li>
+      <li><strong>Automatic Cloud Backups Disabled:</strong> Android automatic cloud backup and device-to-device data extraction are disabled in the app manifest to keep sensitive vault data from leaving your device unexpectedly.</li>
+      <li><strong>User-Initiated Exports &amp; Backups:</strong> If you choose to use the optional Pro backup or export features, TuckDocket generates an encrypted <code>.vaultbak</code> backup file or CSV file saved strictly to the destination you select on your device.</li>
+      <li><strong>Google Play Billing (In-App Purchases):</strong> Optional upgrades to TuckDocket Pro (Lifetime) are processed directly by Google Play. We do not receive or store your payment card, bank, or billing credentials; Google Play provides only purchase verification tokens and entitlement status to unlock Pro features on your account.</li>
     </ul>
 
     <h2>3. Permissions &amp; System Services Used</h2>
